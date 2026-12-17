@@ -1,0 +1,9 @@
+# Exclude virtual environments, cached items, and bulky dataset source files from the Vercel bundle
+venv/
+.venv/
+__pycache__/
+*.pyc
+sample_data/
+logs.txt
+streamlit_logs.txt
+pca_features.npy
